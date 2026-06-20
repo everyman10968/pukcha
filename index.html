@@ -3,33 +3,30 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>แน็คสายปั่น - ร้านนมนั่งชิล</title>
+    <title>ปั๊กชานมหวานร้อย - ร้านชานมสุดฮิต</title>
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Mali:wght@400;500;600;700&family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <!-- Custom CSS -->
     <link rel="stylesheet" href="index.css">
 </head>
 <body>
+    
     <!-- Section 1: Hero Banner -->
     <header class="hero" id="home">
-        <div class="hero-content">
-            <!-- โลโก้ร้าน (ใช้ onerror เพื่อแสดง Placeholder หากไม่พบรูปภาพ) -->
-            <img src="./assets/logo.png" alt="โลโก้ แน็คสายปั่น" class="hero-logo" onerror="this.src='https://placehold.co/300x300/ffb6b9/ffffff?text=Logo'">
-            
-            <h1 class="hero-headline">แน็คสายปั่น ยินดีต้อนรับ!</h1>
-            <p class="hero-subheadline">นมสดแท้ 100% หอม หวาน มัน อร่อย ชื่นใจ บรรยากาศชิลๆ</p>
-            
-            <div class="button-group">
-                <a href="https://line.me/th/" target="_blank" class="btn btn-line">
-                    <svg viewBox="0 0 24 24" class="line-icon"><path fill="currentColor" d="M23.99 11.23c0-4.9-4.88-8.91-10.95-8.91C6.96 2.32 2 6.33 2 11.23c0 4.39 3.8 8.09 9.17 8.81.36.08.85.24.97.55.11.28.05.71.02.9l-.21 1.25c-.06.33-.29 1.45 1.27.79 1.56-.66 8.44-4.97 9.87-8.31.6-1.39.9-2.73.9-3.99zm-13.9 1.95h-2.58c-.37 0-.67-.3-.67-.67V7.36c0-.37.3-.67.67-.67h.51c.37 0 .67.3.67.67v4.49h1.39c.37 0 .67.3.67.67v.49c0 .37-.3.67-.67.67zm1.88 0h-.51c-.37 0-.67-.3-.67-.67V7.36c0-.37.3-.67.67-.67h.51c.37 0 .67.3.67.67v5.15c0 .37-.3.67-.67.67zm4.36-3.23l-1.95-2.41a.66.66 0 00-.51-.24c-.16 0-.31.06-.42.17l.01-.01c-.13.12-.2.28-.2.46v2.03c0 .37-.3.67-.67.67h-.51c-.37 0-.67-.3-.67-.67V7.36c0-.37.3-.67.67-.67h.51c.37 0 .67.3.67.67v2.02l1.95-2.41a.66.66 0 01.51-.24c.16 0 .31.06.42.17l-.01-.01c.13.12.2.28.2.46v4.61c0 .37-.3.67-.67.67h-.51c-.37 0-.67-.3-.67-.67v-2.01zM10.15 8.7h-1.39V7.36c0-.37.3-.67.67-.67h2.58c.37 0 .67.3.67.67v.49c0 .37-.3.67-.67.67h-1.85v.69h1.85c.37 0 .67.3.67.67v.49c0 .37-.3.67-.67.67h-1.85v.72h1.85c.37 0 .67.3.67.67v.49c0 .37-.3.67-.67.67h-2.58c-.37 0-.67-.3-.67-.67V8.7z"/></svg>
-                    สั่งของ / สอบถามทาง LINE
-                </a>
-                <a href="https://web.facebook.com/premnomsod" target="_blank" class="btn btn-fb">
-                    <svg viewBox="0 0 24 24" class="line-icon"><path fill="currentColor" d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.469h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.469h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
-                    ติดตามเราบน Facebook
-                </a>
+        <div class="hero-shape"></div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="logo-wrapper">
+                    <img src="./logo.png" alt="โลโก้ ปั๊กชานมหวานร้อย" class="hero-logo" onerror="this.src='https://placehold.co/300x300/FFD1DC/FF7B25?text=Logo'">
+                </div>
+                <h1 class="hero-headline">ปั๊กชานมหวานร้อย</h1>
+                <p class="hero-subheadline">อร่อยเข้มข้น หวานมันโดนใจ ชาไทยแท้ๆ สไตล์วัยรุ่น! แวะมาเติมความสดชื่นได้ที่นี่</p>
+                <div class="button-group">
+                    <a href="#menu" class="btn btn-primary">ดูเมนูแนะนำ</a>
+                    <a href="#location" class="btn btn-secondary">ดูการเดินทาง</a>
+                </div>
             </div>
         </div>
     </header>
@@ -37,24 +34,16 @@
     <!-- Section 2: Atmosphere -->
     <section class="atmosphere" id="atmosphere">
         <div class="container">
-            <h2 class="section-title">แวะมานั่งชิลที่ร้านเรา</h2>
+            <div class="section-header">
+                <span class="badge">Vibe Check</span>
+                <h2 class="section-title">บรรยากาศสุดชิล มุมถ่ายรูปเพียบ!</h2>
+            </div>
             <div class="gallery-grid">
-                <!-- ใส่รูปภาพบรรยากาศ -->
-                <div class="gallery-item">
-                    <img src="./บรรยากาศในร้าน/461514505_2344750892530926_8616067714999523478_n.jpg" alt="บรรยากาศร้านรูปที่ 1" onerror="this.src='https://placehold.co/400x300/fae3d9/ff8fab?text=Atmosphere+1'">
-                </div>
-                <div class="gallery-item">
-                    <img src="./บรรยากาศในร้าน/492518988_2527277434278270_2006123765050258299_n.jpg" alt="บรรยากาศร้านรูปที่ 2" onerror="this.src='https://placehold.co/400x300/fae3d9/ff8fab?text=Atmosphere+2'">
-                </div>
-                <div class="gallery-item">
-                    <img src="./บรรยากาศในร้าน/492549908_2527277360944944_1235157329857653281_n.jpg" alt="บรรยากาศร้านรูปที่ 3" onerror="this.src='https://placehold.co/400x300/fae3d9/ff8fab?text=Atmosphere+3'">
-                </div>
-                <div class="gallery-item">
-                    <img src="./บรรยากาศในร้าน/493940943_2527267730945907_8741123150059989016_n.jpg" alt="บรรยากาศร้านรูปที่ 4" onerror="this.src='https://placehold.co/400x300/fae3d9/ff8fab?text=Atmosphere+4'">
-                </div>
-                <div class="gallery-item">
-                    <img src="./บรรยากาศในร้าน/494147542_2529628654043148_5498278050551664507_n.jpg" alt="บรรยากาศร้านรูปที่ 5" onerror="this.src='https://placehold.co/400x300/fae3d9/ff8fab?text=Atmosphere+5'">
-                </div>
+                <div class="gallery-item"><img src="./บรรยากาศในร้าน/461514505_2344750892530926_8616067714999523478_n.jpg" alt="บรรยากาศร้าน 1" loading="lazy" onerror="this.src='https://placehold.co/400x300/FFF5F2/FF7B25?text=Atmosphere+1'"></div>
+                <div class="gallery-item"><img src="./บรรยากาศในร้าน/492518988_2527277434278270_2006123765050258299_n.jpg" alt="บรรยากาศร้าน 2" loading="lazy" onerror="this.src='https://placehold.co/400x300/FFF5F2/FF7B25?text=Atmosphere+2'"></div>
+                <div class="gallery-item"><img src="./บรรยากาศในร้าน/492549908_2527277360944944_1235157329857653281_n.jpg" alt="บรรยากาศร้าน 3" loading="lazy" onerror="this.src='https://placehold.co/400x300/FFF5F2/FF7B25?text=Atmosphere+3'"></div>
+                <div class="gallery-item"><img src="./บรรยากาศในร้าน/493940943_2527267730945907_8741123150059989016_n.jpg" alt="บรรยากาศร้าน 4" loading="lazy" onerror="this.src='https://placehold.co/400x300/FFF5F2/FF7B25?text=Atmosphere+4'"></div>
+                <div class="gallery-item"><img src="./บรรยากาศในร้าน/494147542_2529628654043148_5498278050551664507_n.jpg" alt="บรรยากาศร้าน 5" loading="lazy" onerror="this.src='https://placehold.co/400x300/FFF5F2/FF7B25?text=Atmosphere+5'"></div>
             </div>
         </div>
     </section>
@@ -62,81 +51,168 @@
     <!-- Section 3: Highlight Menu -->
     <section class="menu" id="menu">
         <div class="container">
-            <h2 class="section-title">เมนูแนะนำที่ห้ามพลาด</h2>
+            <div class="section-header">
+                <span class="badge">Our Menu</span>
+                <h2 class="section-title">เมนูสุดฮิต ต้องลอง!</h2>
+            </div>
             <div class="menu-grid">
-                <!-- ใส่รูปภาพเมนู -->
                 <div class="menu-card">
-                    <img src="./เมนูร้าน/493473120_2528534147485932_1438962868243656304_n.jpg" alt="นมชมพูปั่น" onerror="this.src='https://placehold.co/300x300/fff3cd/ffc107?text=Menu+1'">
+                    <div class="menu-img-wrapper"><img src="./เมนูร้าน/493473120_2528534147485932_1438962868243656304_n.jpg" alt="นมชมพูปั่น" loading="lazy" onerror="this.src='https://placehold.co/400x400/FFF5F2/FF7B25?text=Menu'"></div>
                     <div class="menu-info">
                         <h3>นมชมพูปั่น</h3>
+                        <p>หอมหวานชื่นใจ นมชมพูสูตรพิเศษ</p>
                     </div>
                 </div>
                 <div class="menu-card">
-                    <img src="./เมนูร้าน/492846847_2529634777375869_7035050521733813971_n.jpg" alt="ปังเย็นภูเขาไฟ" onerror="this.src='https://placehold.co/300x300/fff3cd/ffc107?text=Menu+2'">
+                    <div class="menu-img-wrapper"><img src="./เมนูร้าน/492846847_2529634777375869_7035050521733813971_n.jpg" alt="ปังเย็นภูเขาไฟ" loading="lazy" onerror="this.src='https://placehold.co/400x400/FFF5F2/FF7B25?text=Menu'"></div>
                     <div class="menu-info">
                         <h3>ปังเย็นภูเขาไฟ</h3>
+                        <p>จัดเต็มเครื่องแน่นๆ ฟินทุกคำ</p>
                     </div>
                 </div>
                 <div class="menu-card">
-                    <img src="./เมนูร้าน/44318093_775478239458207_3282462492936110080_n.jpg" alt="ปังปิ้งช็อกโกแลต" onerror="this.src='https://placehold.co/300x300/fff3cd/ffc107?text=Menu+3'">
+                    <div class="menu-img-wrapper"><img src="./เมนูร้าน/44318093_775478239458207_3282462492936110080_n.jpg" alt="ปังปิ้งช็อกโกแลต" loading="lazy" onerror="this.src='https://placehold.co/400x400/FFF5F2/FF7B25?text=Menu'"></div>
                     <div class="menu-info">
                         <h3>ปังปิ้งช็อกโกแลต</h3>
+                        <p>กรอบนอกนุ่มใน ราดช็อกโกแลตฉ่ำๆ</p>
                     </div>
                 </div>
                 <div class="menu-card">
-                    <img src="./เมนูร้าน/44342331_775477832791581_5534039281854578688_n.jpg" alt="นักเก็ตไก่ทอด" onerror="this.src='https://placehold.co/300x300/fff3cd/ffc107?text=Menu+4'">
+                    <div class="menu-img-wrapper"><img src="./เมนูร้าน/492412841_2527023350970345_4918805182070823305_n.jpg" alt="เครื่องดื่มปั่น" loading="lazy" onerror="this.src='https://placehold.co/400x400/FFF5F2/FF7B25?text=Menu'"></div>
+                    <div class="menu-info">
+                        <h3>สมูทตี้ & เฟรปเป้</h3>
+                        <p>หวานเย็นสดชื่น คลายร้อนได้ดี</p>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="menu-img-wrapper"><img src="./เมนูร้าน/492942909_2528367987502548_811911000064678643_n.jpg" alt="ขนมปังหน้าต่างๆ" loading="lazy" onerror="this.src='https://placehold.co/400x400/FFF5F2/FF7B25?text=Menu'"></div>
+                    <div class="menu-info">
+                        <h3>ปังปิ้งหลากรส</h3>
+                        <p>เลือกหน้าได้ตามใจชอบ อร่อยลงตัว</p>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="menu-img-wrapper"><img src="./เมนูร้าน/493540617_2527023530970327_8570458719034524791_n.jpg" alt="เครื่องดื่มโซดา" loading="lazy" onerror="this.src='https://placehold.co/400x400/FFF5F2/FF7B25?text=Menu'"></div>
+                    <div class="menu-info">
+                        <h3>อิตาเลียนโซดา</h3>
+                        <p>ซ่าสะใจ ตัดเลี่ยนได้เยี่ยม</p>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="menu-img-wrapper"><img src="./เมนูร้าน/44342331_775477832791581_5534039281854578688_n.jpg" alt="นักเก็ตไก่ทอด" loading="lazy" onerror="this.src='https://placehold.co/400x400/FFF5F2/FF7B25?text=Menu'"></div>
                     <div class="menu-info">
                         <h3>นักเก็ตไก่ทอด</h3>
+                        <p>ของทานเล่นกรุบกรอบ ทานเพลิน</p>
+                    </div>
+                </div>
+            </div>
+            <div class="cta-container">
+                <a href="#menu" class="btn btn-primary btn-large">ดูเมนูทั้งหมด</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Customer Reviews -->
+    <section class="reviews" id="reviews">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge">Reviews</span>
+                <h2 class="section-title">เสียงตอบรับจากลูกค้า</h2>
+            </div>
+            <div class="review-grid">
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"ชาไทยหวานร้อยถูกใจสายหวานชัวร์! ชาหอมเข้มข้น ไข่มุกหนึบหนับกำลังดี บรรยากาศร้านก็น่ารัก ถ่ายรูปสวยทุกมุมเลยค่ะ แนะนำให้มาลอง"</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">A</div>
+                        <div class="reviewer-info">
+                            <span class="reviewer-name">น้องเอวา</span>
+                            <span class="reviewer-role">ลูกค้าประจำ</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"ปังเย็นภูเขาไฟคือเดอะเบส! ให้เครื่องเยอะมาก กินกับเพื่อน 3 คนยังแทบไม่หมด ราคาเป็นมิตรกับวัยรุ่นสุดๆ คุ้มค่ามากครับ"</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">B</div>
+                        <div class="reviewer-info">
+                            <span class="reviewer-name">บาส พลภัทร</span>
+                            <span class="reviewer-role">นักเรียน</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"ร้านโปรดเลย เลิกเรียนต้องแวะทุกวัน แม่ค้าน่ารัก เครื่องดื่มอร่อยทุกเมนูเลย โดยเฉพาะเมนูปั่น นุ่มละมุนมากก เลิฟสุดๆ"</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">J</div>
+                        <div class="reviewer-info">
+                            <span class="reviewer-name">Jane_J</span>
+                            <span class="reviewer-role">นักศึกษา</span>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Section 4: Location & Info -->
-    <section class="location" id="location">
+    <!-- Section 5: Location & Footer -->
+    <footer class="footer" id="location">
+        <div class="footer-wave"></div>
         <div class="container">
-            <h2 class="section-title">การเดินทาง & เวลาทำการ</h2>
-            <div class="location-content">
-                <div class="info-card">
-                    <div class="info-item">
-                        <span class="icon">🕒</span>
-                        <div>
-                            <h4>เวลาเปิด-ปิดร้าน</h4>
-                            <p>เปิดให้บริการทุกวัน<br>16:00 น. - 23:00 น.</p>
+            <div class="footer-content">
+                <div class="footer-info">
+                    <div class="footer-brand">
+                        <img src="./logo.png" alt="โลโก้ ปั๊กชานมหวานร้อย" class="footer-logo" onerror="this.src='https://placehold.co/100x100/FFF5F2/FF7B25?text=Logo'">
+                        <h2>ปั๊กชานมหวานร้อย</h2>
+                        <p>ร้านชานมบรรยากาศดี ที่จะทำให้ทุกวันของคุณหวานขึ้น!</p>
+                    </div>
+                    
+                    <div class="info-details">
+                        <div class="info-item">
+                            <div class="icon">🕒</div>
+                            <div>
+                                <h4>เวลาเปิด-ปิดร้าน</h4>
+                                <p>เปิดให้บริการทุกวัน 10:00 น. - 21:00 น.</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="icon">📱</div>
+                            <div>
+                                <h4>ช่องทางการติดต่อ</h4>
+                                <p>Facebook: ปั๊กชานมหวานร้อย</p>
+                                <p>Line: @pugmilktea</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="icon">📍</div>
+                            <div>
+                                <h4>ที่ตั้งร้าน</h4>
+                                <p>ใกล้แยกไฟแดงกลางเมือง (ตัวอย่าง)</p>
+                            </div>
                         </div>
                     </div>
-                    <div class="info-item">
-                        <span class="icon">📍</span>
-                        <div>
-                            <h4>ที่ตั้งร้าน</h4>
-                            <p>แน็คสายปั่น<br>(สามารถระบุที่อยู่ ซอย ถนน หรือจุดสังเกตเพิ่มเติมได้ที่นี่)</p>
-                        </div>
+                    
+                    <div class="footer-cta">
+                        <a href="https://maps.google.com" target="_blank" class="btn btn-primary btn-large cta-map-btn">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 8px;"><polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21 3 6"></polygon><line x1="9" y1="3" x2="9" y2="18"></line><line x1="15" y1="6" x2="15" y2="21"></line></svg>
+                            ดูแผนที่การเดินทาง
+                        </a>
                     </div>
                 </div>
-                <div class="map-container">
-                    <!-- Google Maps Embed Placeholder (สามารถเปลี่ยนลิงก์ใน src ได้) -->
-                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1m2!1s0x0:0x0!2z!5e0!3m2!1sth!2sth!4v1" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                
+                <div class="footer-map">
+                    <div class="map-container">
+                        <!-- Google Maps Embed Placeholder -->
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1m2!1s0x0:0x0!2z!5e0!3m2!1sth!2sth!4v1" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
                 </div>
             </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <h3>อยากทานนมอร่อยๆ หรือยัง?</h3>
-            <div class="button-group">
-                <a href="https://line.me/th/" target="_blank" class="btn btn-line btn-large">
-                    <svg viewBox="0 0 24 24" class="line-icon"><path fill="currentColor" d="M23.99 11.23c0-4.9-4.88-8.91-10.95-8.91C6.96 2.32 2 6.33 2 11.23c0 4.39 3.8 8.09 9.17 8.81.36.08.85.24.97.55.11.28.05.71.02.9l-.21 1.25c-.06.33-.29 1.45 1.27.79 1.56-.66 8.44-4.97 9.87-8.31.6-1.39.9-2.73.9-3.99zm-13.9 1.95h-2.58c-.37 0-.67-.3-.67-.67V7.36c0-.37.3-.67.67-.67h.51c.37 0 .67.3.67.67v4.49h1.39c.37 0 .67.3.67.67v.49c0 .37-.3.67-.67.67zm1.88 0h-.51c-.37 0-.67-.3-.67-.67V7.36c0-.37.3-.67.67-.67h.51c.37 0 .67.3.67.67v5.15c0 .37-.3.67-.67.67zm4.36-3.23l-1.95-2.41a.66.66 0 00-.51-.24c-.16 0-.31.06-.42.17l.01-.01c-.13.12-.2.28-.2.46v2.03c0 .37-.3.67-.67.67h-.51c-.37 0-.67-.3-.67-.67V7.36c0-.37.3-.67.67-.67h.51c.37 0 .67.3.67.67v2.02l1.95-2.41a.66.66 0 01.51-.24c.16 0 .31.06.42.17l-.01-.01c.13.12.2.28.2.46v4.61c0 .37-.3.67-.67.67h-.51c-.37 0-.67-.3-.67-.67v-2.01zM10.15 8.7h-1.39V7.36c0-.37.3-.67.67-.67h2.58c.37 0 .67.3.67.67v.49c0 .37-.3.67-.67.67h-1.85v.69h1.85c.37 0 .67.3.67.67v.49c0 .37-.3.67-.67.67h-1.85v.72h1.85c.37 0 .67.3.67.67v.49c0 .37-.3.67-.67.67h-2.58c-.37 0-.67-.3-.67-.67V8.7z"/></svg>
-                    ทัก LINE หาเราเลย!
-                </a>
-                <a href="https://web.facebook.com/premnomsod" target="_blank" class="btn btn-fb btn-large">
-                    <svg viewBox="0 0 24 24" class="line-icon"><path fill="currentColor" d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.469h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.469h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
-                    ติดต่อทาง Facebook
-                </a>
+            
+            <div class="copyright">
+                <p>&copy; 2026 ปั๊กชานมหวานร้อย. All rights reserved.</p>
             </div>
-            <p class="copyright">© 2026 แน็คสายปั่น. All rights reserved.</p>
         </div>
     </footer>
 </body>
